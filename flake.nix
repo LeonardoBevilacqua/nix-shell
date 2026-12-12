@@ -13,7 +13,7 @@
     home-manager.url = "github:nix-community/home-manager";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
 
-    home-manager-stable.url = "github:nix-community/home-manager/release-26.05";
+    home-manager-stable.url = "github:nix-community/home-manager/release-26.11";
     home-manager-stable.inputs.nixpkgs.follows = "nixpkgs-stable";
 
     nixos-wsl.url = "github:nix-community/NixOS-WSL/main";
@@ -21,7 +21,7 @@
   };
 
   outputs = inputs:
-    inputs.flake-parts.lib.mkFlake { inherit inputs; } (
+    inputs.flake-parts.lib.mkFlake {inherit inputs;} (
       inputs.import-tree ./modules
     );
 }
