@@ -1,6 +1,5 @@
 {...}: {
   flake.modules.nixos.bluesun = {
-    config,
     lib,
     pkgs,
     swayDesktopModule,
@@ -12,7 +11,7 @@
       loader = {
         systemd-boot = {
           enable = true;
-          configurationLimit = 5;
+          configurationLimit = 2;
         };
         efi.canTouchEfiVariables = true;
       };
@@ -145,7 +144,7 @@
       gc = {
         automatic = true;
         dates = "weekly";
-        options = "--delete-older-than 30d";
+        options = "--delete-older-than 5d";
       };
       settings.auto-optimise-store = true;
     };
