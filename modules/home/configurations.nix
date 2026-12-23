@@ -10,7 +10,7 @@
       ];
     };
 
-    "leonardobevilacqua" = inputs.home-manager.lib.homeManagerConfiguration {
+    "leonardobevilacqua" = inputs.home-manager-stable.lib.homeManagerConfiguration {
       pkgs = inputs.nixpkgs.legacyPackages.aarch64-darwin;
       modules = [
         config.flake.modules.homeManager.dotfiles
